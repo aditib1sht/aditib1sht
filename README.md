@@ -1,5 +1,30 @@
-## Hi there 👋
+# Hi, I am Aditi Bisht!
 
+## About Me
+- BSc Data Science Student at K.R. Mangalam University, Gurugram
+- Currently learning Python, Linux, Git/GitHub and Data Science fundamentals.
+- Interested in Artificial Intelligence, Machine Learning and Data Science.
+
+## Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Languages | Python (Beginner), SQL (Learning) |
+| Tools | Git, GitHub, VS Code, Linux Terminal |
+| Concepts | Data Analysis, Problem Solving, File Handling |
+
+## Featured Projects
+- **CSE103 Lab – LAB 3**
+- Practising Git workflows, repository management, Linux commands and documentation.
+- GitHub Repository: [Add your repository link here]
+
+## Currently Working On
+- Learning Python programming and Data Science fundamentals.
+- Building academic projects and improving problem-solving skills.
+
+## Connect With Me
+- LinkedIn: [Add your LinkedIn profile URL]
+- Email: [Add your college email address]
 <!--
 **aditib1sht/aditib1sht** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
