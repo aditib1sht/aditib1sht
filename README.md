@@ -16,15 +16,15 @@
 ## Featured Projects
 - **CSE103 Lab – LAB 3**
 - Practising Git workflows, repository management, Linux commands and documentation.
-- GitHub Repository: [Add your repository link here]
+- GitHub Repository: https://github.com/aditib1sht/cse103-lab-LAB3.git
 
 ## Currently Working On
 - Learning Python programming and Data Science fundamentals.
 - Building academic projects and improving problem-solving skills.
 
 ## Connect With Me
-- LinkedIn: [Add your LinkedIn profile URL]
-- Email: [Add your college email address]
+- LinkedIn: www.linkedin.com/in/aditi-bisht-b025613a3
+- Email: 2601840011@krmu.edu.in
 <!--
 **aditib1sht/aditib1sht** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
